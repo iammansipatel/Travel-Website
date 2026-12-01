@@ -1,0 +1,4105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    font-family: "Ubuntu", sans-serif;
+    color: white;
+}
+
+/* =============== Hero Section ===================== */
+
+.hero {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(rgba(0, 80, 100, 0.2),
+            rgba(0, 80, 100, 0.2)),
+        url("./images/Rectangle\ 62.png") center/cover no-repeat;
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+}
+
+.logo {
+    position: relative;
+    color: #0e8a9b;
+}
+
+.logo img {
+    width: 10vw;
+    justify-content: left;
+}
+
+.logo-text {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.logo-text span {
+    color: white;
+}
+
+.logo small {
+    position: absolute;
+    top: 35px;
+    left: 38px;
+    background: #3a4a52;
+    color: white;
+    font-size: 0.563rem;
+    letter-spacing: 2px;
+    padding: 0.104vw 0.417vw;
+}
+
+.nav {
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+    text-decoration: underline;
+    text-underline-offset: 0.5vw;
+    text-decoration-color: #ffff;
+}
+
+.nav-links {
+    width: 35.552vw;
+    height: 1.094vw;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 30px;
+    display: flex;
+    gap: 1.458vw;
+    margin-top: 40px;
+    margin-left: 20px;
+    gap: 90px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+.nav-links .active {
+    color: #2f4a57;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 0.938vw;
+    margin-bottom: 30px;
+}
+
+.nav-icons {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+.hero-content {
+    position: absolute;
+    top: 195px;
+    left: 55px;
+}
+
+.hero-content h1 {
+    color: #FFFFFF;
+    font-size: 4.728rem;
+    line-height: 112%;
+    font-weight: 500;
+    font-family: 'Ubuntu', sans-serif;
+    text-shadow: 9px 8px 9px #0005;
+}
+
+.hero-content p {
+    color: #FFFFFF;
+    margin-top: 50px;
+    font-size: 1.6rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 140%;
+}
+
+.btn {
+    width: 15.552vw;
+    height: 8.075vh;
+    display: inline-block;
+    margin-top: 50px;
+    padding: 15px 47px;
+    background: #0b3a54;
+    color: white;
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    text-decoration: none;
+    border-radius: 40px;
+    transition: 0.3s;
+    text-align: center;
+    justify-content: center;
+}
+
+.btn:hover {
+    background: #0a2e43;
+    transform: translateY(-3px);
+}
+
+.cards {
+    position: absolute;
+    top: 150px;
+    right: 6.792vw;
+    width: 53.229vw;
+    height: 35.917vw;
+}
+
+.card {
+    position: absolute;
+    border-radius: 22px;
+    background-size: cover;
+    background-image: url("./images/hero-img.png");
+}
+
+.progress {
+    position: absolute;
+    left: 710px;
+    right: 38px;
+    top: 625px;
+    bottom: 70px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.progress b {
+    color: #3a4a52;
+    font-size: 1.125rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    margin-left: -11px;
+}
+
+.progress span {
+    color: white;
+    font-size: 1.125rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.bar {
+    position: absolute;
+    flex: 1;
+    width: 40.033vw;
+    height: 2.5px;
+    background: white;
+    border-radius: 10px;
+    margin-left: 70px;
+}
+
+.fill {
+    position: absolute;
+    top: -1px;
+    width: 14.875vw;
+    height: 6px;
+    background: #3a4a52;
+    border-radius: 10px;
+}
+
+
+/* ================ Section 2 ================== */
+
+.branding {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brandd {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brandd img {
+    width: 9vw;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1vw;
+}
+
+/* =============== Section 3 =================== */
+
+.services {
+    width: 100%;
+    height: 5.469vw;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-self: center;
+    justify-items: center;
+    padding: 0vw 2.927vw;
+}
+
+.service-card {
+    display: flex;
+    gap: 2.521vw;
+    margin: 3vw;
+    margin-right: 1vw;
+}
+
+.service-icon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    flex-shrink: 0;
+}
+
+.service-icon1 {
+    width: 4.688vw;
+    height: 3.821vh;
+}
+
+.service-text1 {
+    width: 15.816vw;
+    height: 5.469vh;
+    gap: 50px;
+}
+
+.service-text1 h3 {
+    width: 15.781vw;
+    height: 1.667vw;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    letter-spacing: -0.5px;
+    color: #15152b;
+    margin: 0 0 2.5vw;
+}
+
+.service-text1 p {
+    width: 20.816vw;
+    height: 3.021vh;
+    font-size: 1.063rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.8125;
+    color: #555b66;
+    margin: 0;
+}
+
+.service-icon2 {
+    width: 4.688vw;
+    height: 3.821vh;
+    margin-left: 60px;
+}
+
+.service-text2 h3 {
+    width: 15.781vw;
+    height: 1.667vw;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    letter-spacing: -0.5px;
+    color: #15152b;
+    margin: 0 20px 30px;
+}
+
+.service-text2 p {
+    width: 18.716vw;
+    height: 3.021vh;
+    font-size: 1.063rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.8125;
+    letter-spacing: -0.2px;
+    color: #555b66;
+    margin: 0 20px 30px;
+}
+
+.service-icon3 {
+    width: 2.688vw;
+    height: 3.821vh;
+    margin-left: -25px;
+}
+
+.service-text3 h3 {
+    width: 15.781vw;
+    height: 1.667vw;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    letter-spacing: -0.5px;
+    color: #15152b;
+    margin: 0 70px 30px;
+}
+
+.service-text3 p {
+    width: 18.816vw;
+    height: 3.021vh;
+    font-size: 1.063rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.8125;
+    color: #555b66;
+    margin: 0 70px;
+}
+
+/* ===================== Section 4 ========================= */
+
+.destinations {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.destinations__title {
+    height: 2.396vh;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-size: 3.375rem;
+    font-weight: bold;
+    color: #2b2b2b;
+    padding-bottom: 10.625vw;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.destinations__bg {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 370px;
+    background: linear-gradient(180deg,
+            #89A7B2 0%,
+            #028B95 100%);
+}
+
+.slider img {
+    width: 90.374vw;
+    height: 40.167vw;
+    position: absolute;
+    z-index: 1;
+    margin: 0 auto;
+    margin-top: 7.417vw;
+    padding-left: 7.5vw;
+}
+
+.controls {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    gap: 3.333vw;
+    padding: 2.5vw 0 4.167vw;
+    margin-top: 47.333vw;
+}
+
+.controls button {
+    width: 4.508vh;
+    height: 4.508vh;
+    border-radius: 50%;
+    border: none;
+    background: #FFFFFF;
+    color: #F5F5F5;
+    box-shadow: 0 0 0 8px #F5F5F5;
+    cursor: pointer;
+}
+
+.controls button img {
+    margin-top: 0vw;
+}
+
+.controls .btn-next {
+    background: #14384a;
+    color: #fff;
+    box-shadow: 0 0 0 8px #fff;
+}
+
+/* ==================== section 5 ====================== */
+
+.process {
+    width: 0vw;
+    margin: 5vw 0vw 0vw 5vw;
+    /* padding: 4.167vw 1.042vw; */
+    text-align: center;
+}
+
+.process-title {
+    width: 20.49vw;
+    height: 2.396vh;
+    font-size: 3.375rem;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 1.042vw;
+    /* margin: 5vw 0vw 0vw 35vw; */
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 130%;
+}
+
+.process-subtitle {
+    width: 34.365vw;
+    height: 1.458vh;
+    font-size: 1.25rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    color: #666;
+    /* margin: 5vw 0vw 4vw 28vw;     */
+    line-height: 140%;
+}
+
+.steps {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.563vw;
+}
+
+.step {
+    width: 15.552vw;
+    position: relative;
+}
+
+.step:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 2.083vw;
+    left: 50%;
+    width: 130%;
+    border-top: 6px dashed #dcdce2;
+}
+
+.step-number {
+    width: 3.906vw;
+    height: 3.906vw;
+    margin: 0 auto 2.604vw;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-family: 'Gilroy', sans-serif;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.step:nth-child(1) .step-number {
+    background-color: #2eb0df;
+}
+
+.step:nth-child(2) .step-number {
+    background-color: #ffac2f;
+}
+
+.step:nth-child(3) .step-number {
+    background-color: #17445c;
+}
+
+.step h3 {
+    width: 20.054vw;
+    height: 1.667vh;
+    font-size: 1.313rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    color: #111827;
+    margin-bottom: 1.302vw;
+    margin-top: 1.563vw;
+}
+
+.step p {
+    width: 20.135vw;
+    height: 3.021vh;
+    font-size: 1.063rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.65;
+    letter-spacing: -0.2px;
+    color: #666;
+}
+
+/* =================== Section 6 ==================== */
+
+.packages {
+    width: 69.792vw;
+    height: 62.667vh;
+    margin: auto;
+    padding: 1.563vw 1.042vw 3.125vw;
+    text-align: center;
+}
+
+.packages h2 {
+    width: 30.49vw;
+    height: 2.396vh;
+    font-size: 3.375rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    text-align: center;
+    /* margin-top: 2.083vw; */
+}
+
+.subtitle {
+    width: 43.365vw;
+    height: 2.917vh;
+    margin: 7.813vw auto 1.771vw;
+    color: #696969;
+    font-size: 1.25rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.5;
+    margin-top: 4.604vw;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 4.688vw;
+    margin-bottom: 1.875vw;
+}
+
+.filters button {
+    height: 5.188vh;
+    padding: 0.521vw 1.823vw;
+    border: none;
+    border-radius: 6px;
+    background: #F5F5F5;
+    color: #777;
+    font-size: 1.125rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    cursor: pointer;
+    margin-top: 2.604vw;
+}
+
+.filters button:hover,
+.filters .active {
+    background: #123b50;
+    color: white;
+}
+
+.package-grid {
+    width: 80.792vw;
+    height: 51.667vh;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.083vw;
+    margin-left: -7.292vw;
+}
+
+.cardss {
+    width: 26.875vw;
+    height: 45.969vh;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.card-header span {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.card-header span b {
+    color: #FFAC33;
+}
+
+.text-card {
+    width: 26.875vw;
+    height: 45.969vh;
+    background: #f1f1f1;
+    padding: 1.146vw 0.938vw;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-card p {
+    margin-top: 0.938vw;
+    font-size: 1.125rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.5;
+}
+
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.price small {
+    display: block;
+    color: #777;
+    font-size: 1.125rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 0.26vw;
+}
+
+.price strong {
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.book-btn {
+    width: 7.813vw;
+    background: #123b50;
+    color: white;
+    border: none;
+    padding: 0.573vw 1.302vw;
+    border-radius: 1.563vw;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.book-btn:hover {
+    background: #0a2e43;
+    transform: translateY(-3px);
+}
+
+.img-card img {
+    width: 110%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: -0.521vw;
+}
+
+.img-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.4),
+            transparent 40%);
+    pointer-events: none;
+}
+
+.img-card .card-header {
+    position: absolute;
+    top: 0.833vw;
+    left: 0.729vw;
+    right: 0.729vw;
+    color: white;
+    z-index: 2;
+}
+
+
+.featured {
+    position: absolute;
+    top: 3.125vw;
+    left: -1.042vw;
+    width: 5.729vw;
+    padding: 0.417vw 0.521vw;
+    background-color: #f39c12;
+    color: #2C2727;
+    font-size: 0.875rem;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 6px;
+    z-index: 2;
+}
+
+.add-btn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 4.385vw;
+    height: 4.927vh;
+    background: white;
+    color: #123b50;
+    border: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.add-btn img {
+    width: 1.100vw;
+    height: 2.100vh;
+    margin-left: 1.823vw;
+    margin-top: 0.521vw;
+}
+
+.heart-btn {
+    width: 5.25vw;
+    height: 5.25vw;
+    position: absolute;
+    bottom: 0.521vw;
+    right: 0.625vw;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.5rem;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* ================= Footer ================ */
+
+.contact-bar {
+    background-color: #EFEFFF;
+    padding: 1.042vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4.167vw;
+    /* margin-top: 37.5vw; */
+    width: 100%;
+    height: 100%;
+}
+
+/* .contact-bar img {
+    width: 1.700vw;
+    height: 2.900vh;
+} */
+
+.number {
+    display: flex;
+    align-items: center;
+    gap: 0.26vw;
+}
+
+.email {
+    display: flex;
+    align-items: center;
+    gap: 0.26vw;
+}
+
+.phone img {
+    width: 1.700vw;
+    height: 2.900vh;
+    color: #0D3E55;
+}
+
+.mail img {
+    width: 1.10vw;
+    height: 2.10vh;
+    color: #0D3E55;
+}
+
+.contact-bar a {
+    color: #696969;
+    text-decoration: none;
+    font-size: 1.25rem;
+    font-weight: 500;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.contact-bar i {
+    color: #12324a;
+    font-size: 1.25rem;
+    margin-right: 0.417vw;
+}
+
+.features {
+    width: 99vw;
+    background-color: #4CAAB8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.042vw;
+    padding-left: 5.729vw;
+    padding-right: 4.688vw;
+}
+
+.feature {
+    text-align: center;
+}
+
+.feature img {
+    color: #0D3E55;
+}
+
+.feature i {
+    color: #12324a;
+    font-size: 1.375;
+    margin-bottom: 0.521vw;
+}
+
+.feature p {
+    color: #FFFFFF;
+    font-size: 1.125rem;
+    font-weight: 500;
+    font-family: 'Ubuntu', sans-serif;
+    margin-top: 0.521vw;
+}
+
+.footer {
+    background: url("./images/Footerbg.png");
+    background-size: cover;
+    background-position: center;
+    padding: 2.344vw 1.563vw 0.781vw;
+    color: white;
+}
+
+.footer-container {
+    max-width: 60.417vw;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.1fr;
+    gap: 2.604vw;
+    margin-left: 6.771vw;
+}
+
+.logo {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 1.302vw;
+    padding-top: 0.781vw;
+}
+
+.logo i {
+    position: absolute;
+    top: -0.26vw;
+    left: 1.563vw;
+    font-size: 1.146vw;
+    transform: rotate(-45deg);
+}
+
+.logo span {
+    font-size: 2.604vw;
+    font-weight: bold;
+}
+
+.logo small {
+    position: absolute;
+    bottom: 0.625vw;
+    left: 1.823vw;
+    background-color: #12324a;
+    padding: 0.156vw 0.417vw;
+    font-size: 0.469vw;
+    letter-spacing: 0.104vw;
+}
+
+.brand {
+    width: 30.531vw;
+    margin-left: -5.208vw;
+}
+
+.brand p {
+    font-size: 1.125rem;
+    font-family: 'Ubuntu', sans-serif;
+    line-height: 1.5;
+    margin-bottom: 1.302vw;
+    margin-top: 1.042vw;
+    margin-right: 1.042vw;
+}
+
+.socials {
+    display: flex;
+    gap: 1.042vw;
+}
+
+.socials a {
+    width: 2.448vw;
+    height: 2.448vw;
+    /* background-color: #12324a;
+    color: white; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.socials a:hover {
+    /* background-color: #234d68; */
+    transform: translateY(-3px);
+}
+
+.links {
+    display: flex;
+    gap: 4.688vw;
+    text-decoration: underline;
+    text-underline-offset: 0.5vw;
+}
+
+.links ul {
+    list-style: none;
+}
+
+.links li {
+    margin-bottom: 0.781vw;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.links a:hover {
+    opacity: 0.7;
+}
+
+.newsletter h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 0.521vw;
+}
+
+.newsletter p {
+    font-size: 1rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 1.563vw;
+}
+
+.subscribe {
+    width: 25.5vw;
+    height: 7.917vh;
+    display: flex;
+    gap: 0.417vw;
+    margin-top: 3.125vw;
+    margin-right: -2.604vw;
+}
+
+.subscribe input {
+    width: 100%;
+    height: 100%;
+    padding: 0.521vw;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    font-size: 1rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+    padding: 1.3vw 0.800vw;
+}
+
+.subscribe button {
+    width: 4.917vw;
+    height: 7.917vh;
+    background-color: #12324a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.subscribe button:hover {
+    background-color: #234d68;
+}
+
+.subscribe button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#message {
+    margin-top: 0.938vw;
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 2.083vw;
+    font-size: 1rem;
+    font-weight: normal;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+
+.subscribe .form-msg {
+    margin-top: 8px;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+.subscribe .form-msg.error {
+    color: #E53935;
+}
+
+.subscribe .form-msg.success {
+    color: #2E7D32;
+}
+
+.subscribe input.invalid {
+    border: 1px solid #E53935;
+}
+
+
+/* .nav{
+    display: flex;
+    gap: 70px;
+}\ */
+/* ================ Responsive =============== */
+
+/* ==================== Section 1 =================== */
+
+@media (min-width: 1025px) and (max-width: 1920px) {
+    .hero {
+        width: auto;
+        height: 55vw;
+    }
+
+    .navbar {
+        width: 100%;
+        /* gap: 30.667vw; */
+        /* margin: 2vw; */
+        justify-content: space-between;
+        padding: 0vw 3.902vw;
+        justify-content: space-between;
+    }
+
+    .logo {
+        margin-bottom: 0;
+    }
+
+    .logo img {
+        width: 10vw;
+        height: 100%;
+        justify-content: left;
+    }
+
+    .nav{
+        gap: 3vw;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #ffff;
+    }
+
+    .nav-links {
+        margin: 0 auto;
+        gap: 3vw;
+        font-size: 1rem;
+        width: auto;
+        height: auto;
+    }
+
+    .nav-icons {
+        margin: 0;
+    }
+
+    .hero-content {
+        top: 12.021vw;
+        margin: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 3.625rem;
+        margin: 0vw 0vw 0vw -2vw;
+    }
+
+    .hero-content p {
+        margin: 2vw 0vw 0vw -2vw;
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        width: auto;
+        height: auto;
+        margin: 2vw 0vw 0vw -2vw;
+        padding: 14px 42px;
+        font-size: 1.1rem;
+    }
+
+    .cards {
+        top: 8.813vw;
+    }
+
+    .card {
+        left: 7vw;
+        width: 50.229vw;
+        height: 30.917vw;
+        top: 2vw;
+    }
+
+    .progress {
+        left: auto;
+        right: 40px;
+        top: 40vw;
+        bottom: 40px;
+        width: 48vw;
+    }
+
+    .bar {
+        width: 32vw;
+    }
+
+    .fill {
+        width: 12vw;
+    }
+
+
+    /* ================ Section 2 ===================== */
+
+    .branding {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .brandd {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0vw 10vw;
+    }
+
+    .brandd img {
+        width: 9vw;
+        height: 100%;
+        display: flex;
+        padding: 1vw;
+    }
+
+    /* ======================== Section 3 ====================== */
+
+    .services {
+        width: 100%;
+        height: 5.469vw;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin: 0vw 0vw 0vw 0vw;
+
+    }
+
+    .service-card {
+        display: flex;
+        gap: 2vw;
+        margin: 3vw;
+        margin-right: 1vw;
+    }
+
+    .service-icon {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 45px;
+        flex-shrink: 0;
+    }
+
+    .service-icon1 img {
+        width: 8vw;
+        height: 8vw;
+    }
+
+    .service-icon2 img {
+        width: 8vw;
+        height: 8vw;
+    }
+
+    .service-icon3 img {
+        width: 8vw;
+        height: 8vw;
+    }
+
+    .service-icon1 {
+        width: 4vw;
+        height: 3vw;
+    }
+
+    .service-text1 {
+        width: 15.816vw;
+        height: 5.469vh;
+        gap: 50px;
+    }
+
+    .service-text1 h3 {
+        width: 20.781vw;
+        height: 1.667vw;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 0vw 0vw 1vw 3vw;
+    }
+
+    .service-text1 p {
+        width: 20.816vw;
+        height: 3.021vh;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.8125;
+        color: #555b66;
+        margin: 0vw 0vw 1vw 3vw;
+    }
+
+    .service-icon2 {
+        width: 4vw;
+        height: 3vw;
+        margin-left: 60px;
+    }
+
+    .service-text2 h3 {
+        width: 20.781vw;
+        height: 1.667vw;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 0 0vw 1vw 2vw;
+    }
+
+    .service-text2 p {
+        width: 18.716vw;
+        height: 3.021vh;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.8125;
+        letter-spacing: -0.2px;
+        color: #555b66;
+        margin: 0 0vw 1vw 2vw;
+    }
+
+    .service-icon3 {
+        width: 1vw;
+        height: 3vw;
+        margin-left: -2vw;
+    }
+
+    .service-text3 h3 {
+        width: 15.781vw;
+        height: 1.667vw;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 0 0vw 1vw 6vw;
+    }
+
+    .service-text3 p {
+        width: 20vw;
+        height: 3.021vh;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.8125;
+        color: #555b66;
+        margin: 0 0vw 1vw 6vw;
+    }
+
+    /*====================== Section 4 =============== */
+
+    .destinations {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .destinations__title {
+        height: 2.396vh;
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #2b2b2b;
+        padding-top: 14.625vw;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .destinations__bg {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 23.098vw;
+        background: linear-gradient(180deg,
+                #89A7B2 0%,
+                #028B95 100%);
+    }
+
+    .slider img {
+        width: 90.374vw;
+        height: 55.167vw;
+        position: absolute;
+        z-index: 1;
+        margin: 0 auto;
+        margin-top: -5vw;
+        padding-left: 7.5vw;
+    }
+
+    .controls {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+        gap: 3.333vw;
+        padding: 2.5vw 0 4.167vw;
+        margin-top: 45.333vw;
+    }
+
+    .controls button {
+        width: 4.508vw;
+        height: 4.508vw;
+        border-radius: 50%;
+        border: none;
+        background: #FFFFFF;
+        color: #F5F5F5;
+        box-shadow: 0 0 0 8px #F5F5F5;
+        cursor: pointer;
+    }
+
+    .controls button img {
+        margin-top: 0.5vw;
+    }
+
+    .controls .btn-next {
+        background: #14384a;
+        color: #fff;
+        box-shadow: 0 0 0 8px #fff;
+    }
+
+    /* ==================== section 5 ====================== */
+
+    .process {
+        width: 0vw;
+        margin: 5vw 0vw 0vw 5vw;
+        /* padding: 4.167vw 1.042vw; */
+        text-align: center;
+    }
+
+    .process-title {
+        width: 30.49vw;
+        height: 2.396vh;
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #222;
+        margin-bottom: 1.042vw;
+        margin: 5vw 0vw 0vw 30vw;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 130%;
+    }
+
+    .process-subtitle {
+        width: 40.365vw;
+        height: 1.458vh;
+        font-size: 1.40rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        color: #666;
+        margin: 4vw 0vw 5vw 25vw;
+        line-height: 140%;
+    }
+
+    .steps {
+        width: 100%;
+        display: flex;
+        /* grid-template-columns: repeat(3, 1fr); */
+        gap: 15vw;
+        margin: 0vw 0vw 0vw 5vw;
+    }
+
+    .step {
+        width: 15.552vw;
+        position: relative;
+        margin: 2vw 0vw 0vw 0vw;
+    }
+
+    .step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 2.500vw;
+        left: 50%;
+        width: 180%;
+        border-top: 6px dashed #dcdce2;
+    }
+
+    .step-number {
+        width: 5vw;
+        height: 5vw;
+        margin: 0 auto 2.604vw;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        font-weight: bold;
+        font-family: 'Gilroy', sans-serif;
+        color: white;
+        position: relative;
+        z-index: 1;
+    }
+
+    .step:nth-child(1) .step-number {
+        background-color: #2eb0df;
+    }
+
+    .step:nth-child(2) .step-number {
+        background-color: #ffac2f;
+    }
+
+    .step:nth-child(3) .step-number {
+        background-color: #17445c;
+    }
+
+    .step h3 {
+        width: 19.286vw;
+        height: 2.667vw;
+        font-size: 1.313rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        color: #111827;
+        margin-bottom: 1.302vw;
+        margin-top: 3vw;
+    }
+
+    .step p {
+        width: 20vw;
+        height: 4.833vw;
+        font-size: 1.063rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.65;
+        letter-spacing: -0.2px;
+        color: #666;
+        margin: -1vw 0vw 0vw 0vw;
+    }
+
+    /* =================== Section 6 ==================== */
+
+    .packages {
+        width: 69.792vw;
+        height: 95.667vh;
+        margin: auto;
+        padding: 1.563vw 1.042vw 3.125vw;
+        text-align: center;
+    }
+
+    .packages h2 {
+        width: 35.49vw;
+        height: 2.396vh;
+        font-size: 2.5rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        text-align: center;
+        margin: 6vw 0vw 0vw 16vw;
+    }
+
+    .subtitle {
+        width: 43.365vw;
+        height: 2.917vh;
+        margin: 5vw auto 4vw 13vw;
+        color: #696969;
+        font-size: 1.25rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+    }
+
+    .filters {
+        display: flex;
+        justify-content: center;
+        gap: 4.688vw;
+        margin-bottom: 2.875vw;
+    }
+
+    .filters button {
+        width: 15vw;
+        height: 3vw;
+        padding: 0.521vw 1.823vw;
+        border: none;
+        border-radius: 6px;
+        background: #F5F5F5;
+        color: #777;
+        font-size: 1.125rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        cursor: pointer;
+        margin-top: 5vw;
+    }
+
+    .filters button:hover,
+    .filters .active {
+        background: #123b50;
+        color: white;
+    }
+
+    .package-grid {
+        width: 80.792vw;
+        height: 51.667vh;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.083vw;
+        /* margin-left: -10vw; */
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cardss {
+        width: 26.875vw;
+        height: 45.969vh;
+        border-radius: 8px;
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .card-header h3 {
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .card-header span {
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .card-header span b {
+        color: #FFAC33;
+    }
+
+    .text-card {
+        width: 26.875vw;
+        height: 45.969vh;
+        background: #f1f1f1;
+        padding: 1.146vw 0.938vw;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-card p {
+        margin-top: 0.938vw;
+        font-size: 1.125rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+    }
+
+    .card-footer {
+        margin-top: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .price small {
+        display: block;
+        color: #777;
+        font-size: 1.125rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 0.26vw;
+    }
+
+    .price strong {
+        font-size: 1.5rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .book-btn {
+        width: 7.813vw;
+        background: #123b50;
+        color: white;
+        border: none;
+        padding: 0.573vw 1.302vw;
+        border-radius: 1.563vw;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .book-btn:hover {
+        background: #0a2e43;
+        transform: translateY(-3px);
+    }
+
+    .img-card img {
+        width: 110%;
+        height: 110%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: -0.521vw;
+    }
+
+    .img-card::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0.4),
+                transparent 40%);
+        pointer-events: none;
+    }
+
+    .img-card .card-header {
+        position: absolute;
+        top: 0.833vw;
+        left: 0.729vw;
+        right: 0.729vw;
+        color: white;
+        z-index: 2;
+    }
+
+
+    .featured {
+        position: absolute;
+        top: 5.125vw;
+        left: 0.042vw;
+        width: 7.729vw;
+        padding: 0.417vw 0.521vw;
+        background-color: #f39c12;
+        color: #2C2727;
+        font-size: 0.875rem;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 6px;
+        z-index: 2;
+    }
+
+    .add-btn {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 4.385vw;
+        height: 4.927vh;
+        background: white;
+        color: #123b50;
+        border: none;
+        font-size: 2.5rem;
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    .add-btn img {
+        width: 1.100vw;
+        height: 2.100vh;
+        align-items: center;
+        justify-content: center;
+        margin: 1vw 0vw 0vw 2vw;
+    }
+
+    .heart-btn {
+        width: 5.25vw;
+        height: 5.25vw;
+        position: absolute;
+        bottom: 0vw;
+        right: 0.625vw;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 2.5rem;
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    /* ================= Footer ================ */
+
+    .contact-bar {
+        background-color: #EFEFFF;
+        padding: 1.042vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4.167vw;
+        margin-top: 37.5vw;
+        width: 100%;
+        height: 100%;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        gap: 0.488vw;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .email {
+        display: flex;
+        align-items: center;
+        gap: 0.488vw;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .phone img {
+        width: 1.700vw;
+        height: 2.900vh;
+        color: #0D3E55;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .mail img {
+        width: 1.10vw;
+        height: 2.10vh;
+        color: #0D3E55;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .contact-bar a {
+        color: #696969;
+        text-decoration: none;
+        font-size: 1.125rem;
+        font-weight: 500;
+        font-family: 'Ubuntu', sans-serif;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .contact-bar i {
+        color: #12324a;
+        font-size: 1.25rem;
+        margin-right: 0.417vw;
+    }
+
+    .features {
+        width: 100%;
+        background-color: #4CAAB8;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.042vw;
+        padding-left: 5.729vw;
+        padding-right: 4.688vw;
+    }
+
+    .feature {
+        text-align: center;
+    }
+
+    .feature img {
+        color: #0D3E55;
+    }
+
+    .feature i {
+        color: #12324a;
+        font-size: 1.375;
+        margin-bottom: 0.521vw;
+    }
+
+    .feature p {
+        color: #FFFFFF;
+        font-size: 1rem;
+        font-weight: 500;
+        font-family: 'Ubuntu', sans-serif;
+        margin-top: 0.521vw;
+    }
+
+    .footer {
+        background: url("./images/Footerbg.png");
+        background-size: cover;
+        background-position: center;
+        padding: 2.344vw 1.563vw 0.781vw;
+        color: white;
+    }
+
+    .footer-container {
+        max-width: 60.417vw;
+        display: grid;
+        grid-template-columns: 1.3fr 1fr 1.1fr;
+        gap: 2.604vw;
+        margin-left: 6.771vw;
+    }
+
+    .logo {
+        position: relative;
+        display: inline-block;
+    }
+
+    .logo i {
+        position: absolute;
+        top: -0.26vw;
+        left: 1.563vw;
+        font-size: 1.146vw;
+        transform: rotate(-45deg);
+    }
+
+    .logo span {
+        font-size: 2.604vw;
+        font-weight: bold;
+    }
+
+    .logo small {
+        position: absolute;
+        bottom: 0.625vw;
+        left: 1.823vw;
+        background-color: #12324a;
+        padding: 0.156vw 0.417vw;
+        font-size: 0.469vw;
+        letter-spacing: 0.104vw;
+    }
+
+    .brand {
+        width: 30.531vw;
+        margin-left: -5.208vw;
+    }
+
+    .brand p {
+        font-size: 1rem;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+        margin-bottom: 1.302vw;
+        margin-top: 1.042vw;
+        margin-right: 1.042vw;
+    }
+
+    .socials {
+        display: flex;
+        gap: 1.042vw;
+    }
+
+    .socials a {
+        width: 3.448vw;
+        height: 3.448vw;
+        /* background-color: #12324a;
+        color: white; */
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+    }
+
+    .socials a:hover {
+        /* background-color: #234d68; */
+        transform: translateY(-3px);
+    }
+
+    .links {
+        display: flex;
+        gap: 4.688vw;
+        width: 100%;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+    }
+
+    .links ul {
+        list-style: none;
+        width: 9.756vw;
+    }
+
+    .links li {
+        margin-bottom: 0.781vw;
+    }
+
+    .links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .links a:hover {
+        opacity: 0.7;
+    }
+
+    .newsletter h3 {
+        font-size: 1.1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 0.521vw;
+        width: 30vw;
+    }
+
+    .newsletter p {
+        font-size: 0.9rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 1.563vw;
+    }
+
+    .subscribe {
+        width: 25.5vw;
+        height: 3vw;
+        display: flex;
+        gap: 0.417vw;
+        margin-top: 3.125vw;
+        margin-right: -2.604vw;
+    }
+
+    .subscribe input {
+        width: 100%;
+        height: 4vw;
+        padding: 0.521vw;
+        border: none;
+        border-radius: 5px;
+        outline: none;
+        font-size: 0.8rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        color: #9A9AB0;
+    }
+
+    .subscribe button {
+        width: 5vw;
+        height: 4vw;
+        background-color: #12324a;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .subscribe button img {
+        padding: 0.3vw;
+    }
+
+    .subscribe button:hover {
+        background-color: #234d68;
+    }
+
+    .subscribe button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+    #message {
+        margin-top: 0.938vw;
+        margin-bottom: 0;
+        font-weight: 600;
+    }
+
+    .copyright {
+        text-align: center;
+        margin-top: 2.083vw;
+        font-size: 0.9rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+
+    .subscribe .form-msg {
+        margin-top: 8px;
+        font-size: 14px;
+        min-height: 18px;
+    }
+
+    .subscribe .form-msg.error {
+        color: #E53935;
+    }
+
+    .subscribe .form-msg.success {
+        color: #2E7D32;
+    }
+
+    .subscribe input.invalid {
+        border: 1px solid #E53935;
+    }
+
+}
+
+/* ================= TABLET: 768px - 1024px ================= */
+
+@media (min-width: 767px) and (max-width: 1024px) {
+    .hero {
+        width: 100%;
+        height: 100%;
+        padding-bottom: 60px;
+    }
+
+    .navbar {
+        width: 100vw;
+        height: 100%;
+        padding: 2.604vw 3.906vw;
+        gap: 10VW;
+    }
+
+    .logo {
+        width: 110px;
+        height: auto;
+        margin-bottom: 0;
+    }
+
+    .logo img {
+        width: 100%;
+        height: 100%;
+        height: auto;
+    }
+
+    .nav {
+        gap: 2vw;
+        width: 100%;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        text-decoration-color: #ffff;
+    }
+
+    .nav-links {
+        order: 0;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding-left: 0;
+        gap: 2vw;
+        justify-content: center;
+        display: flex;
+        font-size: 1rem;
+    }
+
+    .nav-icons {
+        margin: 0;
+        gap: 14px;
+    }
+
+    .nav-icons img {
+        width: 5.556vw;
+        height: 5.556vw;
+    }
+
+    .hero-content {
+        position: relative;
+        top: auto;
+        left: auto;
+        padding: 40px 40px 0;
+        text-align: left;
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    .hero-content p {
+        margin-top: 25px;
+        font-size: 1.3rem;
+    }
+
+    .btn {
+        width: auto;
+        height: auto;
+        margin-top: 30px;
+        padding: 14px 44px;
+        font-size: 1.1rem;
+    }
+
+    .cards {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: calc(100% - 80px);
+        height: 50vw;
+        margin: 40px auto 0;
+    }
+
+    .card {
+        width: 93vw;
+        height: 60vw;
+        border-radius: 20px;
+        margin: 0vw 0vw 0vw -2vw;
+    }
+
+    .progress {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: 3vw;
+        bottom: auto;
+        width: calc(100% - 80px);
+        margin: 25px auto 0;
+        gap: 14px;
+    }
+
+    .progress b {
+        margin-left: 0;
+    }
+
+    .bar {
+        position: relative;
+        flex: 1;
+        width: auto;
+        margin-left: 0;
+    }
+
+    .fill {
+        width: 35%;
+    }
+
+
+    /* ================ Section 2 ==================== */
+
+    .branding {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2vw 10vw;
+    }
+
+    .brandd {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .brandd img {
+        width: 9vw;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1vw;
+    }
+
+    /* =================== Section 3 =============== */
+
+    .services {
+        width: 90vw;
+        height: 100%;
+        margin-top: 5.208vw;
+        display: flex;
+        gap: 10vw;
+        grid-template-columns: repeat(3, 1fr);
+        align-items: center;
+        justify-content: center;
+        padding: 0vw;
+        margin: 0vw;
+    }
+
+    .service-card {
+        display: flex;
+    }
+
+    .service-icon {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 45px;
+        flex-shrink: 0;
+    }
+
+    .service-icon1 {
+        width: 4.688vw;
+        height: 3.821vh;
+    }
+
+    .service-text1 {
+        width: 15.816vw;
+        height: 5.469vh;
+        gap: 6.51vw;
+        margin: 10vw -9vw;
+        justify-content: center;
+    }
+
+    .service-text1 h3 {
+        width: 25.781vw;
+        height: 1.667vw;
+        font-size: 1.5rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 3vw 2.604vw 3.906vw;
+    }
+
+    .service-text1 p {
+        width: 20.816vw;
+        height: 3.021vh;
+        font-size: 1.063rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.8125;
+        color: #555b66;
+        margin: 5vw -1vw 0vw 3vw;
+    }
+
+    .service-icon2 {
+        width: 4.688vw;
+        height: 3.821vh;
+        margin-left: 10vw;
+    }
+
+    .service-text2 {
+        width: 20.816vw;
+        height: 5.469vh;
+        gap: 50px;
+        margin: 10vw -6vw;
+    }
+
+    .service-text2 h3 {
+        width: 40.781vw;
+        height: 1.667vw;
+        font-size: 1.4rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 3vw 0vw 3vw -2vw;
+    }
+
+    .service-text2 p {
+        width: 20.716vw;
+        height: 3.021vh;
+        font-size: 1.063rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.8125;
+        letter-spacing: -0.2px;
+        color: #555b66;
+        margin: 5vw 2vw 0vw 0vw;
+    }
+
+    .service-icon3 {
+        width: 2.688vw;
+        height: 3.821vh;
+        margin-left: -1vw;
+        margin-top: 5vw;
+    }
+
+    .service-text3 {
+        width: 15.816vw;
+        height: 5.469vh;
+        gap: 50px;
+        margin: 13vw -6vw;
+    }
+
+    .service-text3 h3 {
+        width: 25.781vw;
+        height: 1.667vw;
+        font-size: 1.5rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 3vw 2.604vw 3.906vw 0vw;
+    }
+
+    .service-text3 p {
+        width: 20.816vw;
+        height: 3.021vh;
+        font-size: 1.063rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.8125;
+        color: #555b66;
+        margin: 0vw 2vw 0vw 0vw;
+    }
+
+
+    /* ===================== Section 4 ========================= */
+
+    .destinations {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        padding-top: 12px;
+        overflow: hidden;
+    }
+
+    .destinations__title {
+        height: 2.396vh;
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #2b2b2b;
+        padding-top: 10.625vw;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .destinations__bg {
+        /* width: 40.781vw;
+        height: 1.667vw; */
+        font-size: 1.4rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.5px;
+        color: #15152b;
+        margin: 3vw 0vw 3vw -2vw;
+        /* width: 100%;
+        height: 100%; */
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 200px;
+        background: linear-gradient(180deg,
+                #89A7B2 0%,
+                #028B95 100%);
+    }
+
+    .slider img {
+        width: 90.936vw;
+        height: 70.887vw;
+        position: absolute;
+        z-index: 1;
+        margin: 0 auto;
+        margin-top: -15vw;
+        padding-left: 3.719vw;
+    }
+
+    .controls {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+        gap: 5.208vw;
+        padding: 5.906vw 0vw 6.51vw;
+        margin-top: 40.656vw;
+    }
+
+    .controls button {
+        width: 6.508vh;
+        height: 6.508vh;
+        border-radius: 50%;
+        border: none;
+        background: #FFFFFF;
+        color: #F5F5F5;
+        box-shadow: 0 0 0 8px #F5F5F5;
+        cursor: pointer
+    }
+
+    .controls button img {
+        margin-top: 0.4vw;
+    }
+
+    .controls .btn-next {
+        background: #14384a;
+        color: #fff;
+        box-shadow: 0 0 0 8px #fff;
+    }
+
+    /* ==================== section 5 ====================== */
+
+    .process {
+        width: 0vw;
+        margin: 5vw 0vw 0vw 5vw;
+        /* padding: 4.167vw 1.042vw; */
+        text-align: center;
+    }
+
+    .process-title {
+        width: 40.49vw;
+        height: 2.396vh;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #222;
+        margin-bottom: 1.042vw;
+        margin: 5vw 2vw 0vw 25vw;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 130%;
+    }
+
+    .process-subtitle {
+        width: 70.365vw;
+        height: 1.458vh;
+        font-size: 1.25rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        color: #666;
+        margin: 7vw 1vw 5vw 10vw;
+        line-height: 140%;
+    }
+
+    .steps {
+        width: 100%;
+        display: flex;
+        /* grid-template-columns: repeat(3, 1fr); */
+        gap: 20vw;
+    }
+
+    .step {
+        width: 15.552vw;
+        position: relative;
+    }
+
+    .step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 6vw;
+        left: 50%;
+        width: 220%;
+        border-top: 6px dashed #dcdce2;
+    }
+
+    .step-number {
+        width: 6.906vw;
+        height: 6.906vw;
+        margin: 3vw auto 2.604vw;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+        font-weight: bold;
+        font-family: 'Gilroy', sans-serif;
+        color: white;
+        position: relative;
+        z-index: 1;
+    }
+
+    .step:nth-child(1) .step-number {
+        background-color: #2eb0df;
+    }
+
+    .step:nth-child(2) .step-number {
+        background-color: #ffac2f;
+    }
+
+    .step:nth-child(3) .step-number {
+        background-color: #17445c;
+    }
+
+    .step h3 {
+        width: 19.286vw;
+        height: 2.667vw;
+        font-size: 1.313rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        color: #111827;
+        margin: 2vw 0vw 1.302vw -2vw;
+    }
+
+    .step p {
+        width: 18.817vw;
+        height: 4.833vw;
+        font-size: 1.063rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.65;
+        letter-spacing: -0.2px;
+        color: #666;
+        margin: 5vw 0vw 0vw -2vw;
+    }
+
+    /* =================== Section 6 ==================== */
+
+    .packages {
+        width: 69.792vw;
+        height: 130.900vh;
+        margin: auto;
+        padding: 1.563vw 1.042vw 3.125vw;
+        text-align: center;
+    }
+
+    .packages h2 {
+        width: 50.49vw;
+        height: 2.396vh;
+        font-size: 2rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        text-align: center;
+        margin: 15vw 0vw 0vw 10vw;
+    }
+
+    .subtitle {
+        width: 60.365vw;
+        height: 2.917vh;
+        margin: 7.813vw auto 4vw 6vw;
+        color: #696969;
+        font-size: 1.25rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+        margin-top: 9vw;
+    }
+
+    .filters {
+        display: flex;
+        justify-content: center;
+        gap: 4.688vw;
+        margin-bottom: 1.875vw;
+        margin: 10vw 0vw 0vw 0vw;
+    }
+
+    .filters button {
+        width: 30vw;
+        height: 6.188vh;
+        padding: 0.521vw 1.823vw;
+        border: none;
+        border-radius: 6px;
+        background: #F5F5F5;
+        color: #777;
+        font-size: 1.125rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        cursor: pointer;
+        margin-top: 2.604vw;
+    }
+
+    .filters button:hover,
+    .filters .active {
+        background: #123b50;
+        color: white;
+    }
+
+    .package-grid {
+        width: 80.792vw;
+        height: 51.667vh;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.083vw;
+        margin-left: -7.292vw;
+        margin-top: 5vw;
+    }
+
+    .cardss {
+        width: 26.875vw;
+        height: 50.969vh;
+        ;
+        border-radius: 8px;
+        position: relative;
+        overflow: hidden;
+        text-align: left;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .card-header h3 {
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .card-header span {
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .card-header span b {
+        color: #FFAC33;
+    }
+
+    .text-card {
+        width: 26.875vw;
+        height: 50.969vh;
+        background: #f1f1f1;
+        padding: 1.146vw 0.938vw;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-card p {
+        margin-top: 0.938vw;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+    }
+
+    .card-footer {
+        margin-top: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .price small {
+        display: block;
+        color: #777;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 2.26vw;
+    }
+
+    .price strong {
+        font-size: 1.2rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .book-btn {
+        width: 15.813vw;
+        background: #123b50;
+        color: white;
+        border: none;
+        padding: 0.573vw 1.302vw;
+        border-radius: 1.563vw;
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .book-btn:hover {
+        background: #0a2e43;
+        transform: translateY(-3px);
+    }
+
+    .img-card img {
+        width: 110%;
+        height: 110%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: -0.521vw;
+    }
+
+    .img-card::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0.4),
+                transparent 40%);
+        pointer-events: none;
+    }
+
+    .img-card .card-header {
+        position: absolute;
+        top: 0.833vw;
+        left: 0.729vw;
+        right: 0.729vw;
+        color: white;
+        z-index: 2;
+    }
+
+
+    .featured {
+        position: absolute;
+        top: 6.125vw;
+        left: -1.042vw;
+        width: 10.729vw;
+        padding: 0.417vw 0.521vw;
+        background-color: #f39c12;
+        color: #2C2727;
+        font-size: 0.875rem;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 6px;
+        z-index: 2;
+    }
+
+    .add-btn {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 4.385vw;
+        height: 4.927vh;
+        background: white;
+        color: #123b50;
+        border: none;
+        font-size: 2.5rem;
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    .add-btn img {
+        width: 1.100vw;
+        height: 2.100vh;
+        align-items: center;
+        justify-content: center;
+        margin: 1vw 0vw 0vw 2vw;
+    }
+
+    .heart-btn {
+        width: 5.25vw;
+        height: 5.25vw;
+        position: absolute;
+        bottom: 1.521vw;
+        right: 0.625vw;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 2.5rem;
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    /* ================= Footer ================ */
+
+    .contact-bar {
+        background-color: #EFEFFF;
+        padding: 1.042vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4.167vw;
+        margin-top: 37.5vw;
+        width: 100%;
+        height: 100%;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        gap: 0.651vw;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .email {
+        display: flex;
+        align-items: center;
+        gap: 0.651vw;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .phone img {
+        width: 1.700vw;
+        height: 2.900vh;
+        color: #0D3E55;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .mail img {
+        width: 2.10vw;
+        height: 2.10vh;
+        color: #0D3E55;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .contact-bar a {
+        color: #696969;
+        text-decoration: none;
+        font-size: 1.125rem;
+        font-weight: 500;
+        font-family: 'Ubuntu', sans-serif;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .contact-bar i {
+        color: #12324a;
+        font-size: 1.25rem;
+        margin-right: 0.417vw;
+    }
+
+    .features {
+        width: 100%;
+        background-color: #4CAAB8;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.042vw;
+        padding-left: 5.729vw;
+        padding-right: 4.688vw;
+    }
+
+    .feature {
+        text-align: center;
+    }
+
+    .feature img {
+        color: #0D3E55;
+    }
+
+    .feature i {
+        color: #12324a;
+        font-size: 1.375;
+        margin-bottom: 0.521vw;
+    }
+
+    .feature p {
+        color: #FFFFFF;
+        font-size: 1rem;
+        font-weight: 500;
+        font-family: 'Ubuntu', sans-serif;
+        margin-top: 0.521vw;
+    }
+
+    .footer {
+        background: url("./images/Footerbg.png");
+        background-size: cover;
+        background-position: center;
+        padding: 2.344vw 1.563vw 0.781vw;
+        color: white;
+    }
+
+    .footer-container {
+        max-width: 60.417vw;
+        display: grid;
+        grid-template-columns: 1.3fr 1fr 1.1fr;
+        gap: 2.604vw;
+        margin-left: 6.771vw;
+    }
+
+    .logo {
+        position: relative;
+        display: inline-block;
+        margin-bottom: 1.302vw;
+        padding-top: 0.781vw;
+    }
+
+    .logo i {
+        position: absolute;
+        top: -0.26vw;
+        left: 1.563vw;
+        font-size: 1.146vw;
+        transform: rotate(-45deg);
+    }
+
+    .logo span {
+        font-size: 2.604vw;
+        font-weight: bold;
+    }
+
+    .logo small {
+        position: absolute;
+        bottom: 0.625vw;
+        left: 1.823vw;
+        background-color: #12324a;
+        padding: 0.156vw 0.417vw;
+        font-size: 0.469vw;
+        letter-spacing: 0.104vw;
+    }
+
+    .brand {
+        width: 30.531vw;
+        margin-left: -5.208vw;
+    }
+
+    .brand p {
+        font-size: 1.125rem;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+        margin-bottom: 1.302vw;
+        margin-top: 1.042vw;
+        margin-right: 1.042vw;
+    }
+
+    .socials {
+        display: flex;
+        gap: 1.042vw;
+    }
+
+    .socials a {
+        width: 5vw;
+        height: 5vw;
+        /* background-color: #12324a;
+        color: white; */
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+    }
+
+    .socials a:hover {
+        /* background-color: #234d68; */
+        transform: translateY(-3px);
+    }
+
+    .links {
+        display: flex;
+        gap: 4.688vw;
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+    }
+
+    .links ul {
+        list-style: none;
+    }
+
+    .links li {
+        margin-bottom: 0.781vw;
+    }
+
+    .links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .links a:hover {
+        opacity: 0.7;
+    }
+
+    .newsletter h3 {
+        width: 30vw;
+        font-size: 1.25rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 0.521vw;
+        margin: 2vw 0vw 0vw 0vw;
+    }
+
+    .newsletter p {
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 1.563vw;
+        margin-top: 1vw;
+    }
+
+    .subscribe {
+        width: 25.5vw;
+        height: 7.917vh;
+        display: flex;
+        gap: 0.417vw;
+        margin-top: 3.125vw;
+        margin-right: -2.604vw;
+    }
+
+    .subscribe input {
+        width: 100vw;
+        height: 4vw;
+        padding: 0.521vw;
+        border: none;
+        border-radius: 5px;
+        outline: none;
+        font-size: 0.8rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .subscribe button {
+        width: 25vw;
+        height: 4vw;
+        background-color: #12324a;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .subscribe button img {
+        padding: 0.5vw;
+    }
+
+    .subscribe button:hover {
+        background-color: #234d68;
+    }
+
+    .subscribe button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+    #message {
+        margin-top: 0.938vw;
+        margin-bottom: 0;
+        font-weight: 600;
+    }
+
+    .copyright {
+        text-align: center;
+        margin-top: 2.083vw;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+
+    .subscribe .form-msg {
+        margin-top: 8px;
+        font-size: 14px;
+        min-height: 18px;
+    }
+
+    .subscribe .form-msg.error {
+        color: #E53935;
+    }
+
+    .subscribe .form-msg.success {
+        color: #2E7D32;
+    }
+
+    .subscribe input.invalid {
+        border: 1px solid #E53935;
+    }
+
+}
+
+
+
+/* ================= MOBILE: 375px - 480px ================= */
+
+@media (min-width: 320px) and (max-width: 767px) {
+    .hero {
+        width: 100vw;
+        height: 100%;
+        padding-bottom: 60px;
+    }
+
+    .navbar {
+        width: 100vw;
+        height: 100%;
+        padding: 2.604vw 3.906vw;
+        justify-content: space-between;
+        display: flex;
+    }
+
+    .logo {
+        width: 110px;
+        height: auto;
+        margin-bottom: 0;
+    }
+
+    .logo img {
+        width: 30vw;
+        height: auto;
+        margin: 0vw 0vw 0vw 7vw;
+    }
+
+    .nav-links {
+        order: 0;
+        width: 100vw;
+        height: 1vw;
+        margin: 0;
+        gap: 4vw;
+        justify-content: center;
+        display: none;
+        font-size: 0.8rem;
+    }
+
+    .nav {
+        width: 100vw;
+        display: grid;
+        gap: 2vw;
+        align-items: center;
+    }
+
+    .nav-icons {
+        margin: 0vw 4vw 4vw 0vw;
+        gap: 1vw;
+        justify-content: right;
+    }
+
+    .nav-icons img {
+        width: 8vw;
+        height: 8vw;
+        align-items: center;
+    }
+
+    .hero-content {
+        position: relative;
+        top: auto;
+        left: auto;
+        padding: 1vw 12.5vw 0;
+        text-align: left;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        width: 80vw;
+        margin-top: 7.813vw;
+        font-size: 0.955rem;
+    }
+
+    .btn {
+        width: auto;
+        height: auto;
+        /* margin-top: 9.375vw; */
+        /* padding: 4.375vw 13.75vw; */
+        font-size: 1rem;
+        justify-content: center;
+        margin: 3vw 0vw 0vw 0vw;
+    }
+
+    .cards {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: 95vw;
+        height: 50vw;
+        margin: 5vw auto 0;
+    }
+
+    .card {
+        width: 100%;
+        height: 60vw;
+        border-radius: 20px;
+    }
+
+    .progress {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: 3vw;
+        bottom: auto;
+        width: calc(100% - 80px);
+        margin: 7.813vw auto 0;
+        gap: 4.375vw;
+    }
+
+    .progress b {
+        margin-left: 0;
+    }
+
+    .bar {
+        position: relative;
+        flex: 1;
+        width: auto;
+        margin-left: 0;
+    }
+
+    .fill {
+        width: 35%;
+    }
+
+
+    /* ================ Section 2 ==================== */
+
+    .branding {
+        width: 12.4vw;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .brandd {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .brandd img {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    /* =================== Section 3 =============== */
+
+    .services {
+        width: 90%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        text-align: center;
+        gap: 3.125vw;
+        padding: 4.688vw 1.563vw;
+        box-sizing: border-box;
+    }
+
+    .service-card {
+        width: 33.33%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 2.5vw;
+        min-width: 0;
+    }
+
+    .service-icon,
+    .service-icon1 {
+        width: 5vw;
+        height: 5vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .service-icon1 img {
+        width: 20vw;
+        height: 20vw;
+    }
+
+    .service-icon2 img {
+        width: 20vw;
+        height: 20vw;
+    }
+
+    .service-icon3 img {
+        width: 20vw;
+        height: 20vw;
+    }
+
+    .service-icon2 {
+        width: 5vw;
+        height: 5vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        margin: 3vw;
+    }
+
+    .service-icon3 {
+        width: 5vw;
+        height: 5vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        margin: 3vw;
+    }
+
+    .service-text1,
+    .service-text2,
+    .service-text3 {
+        width: 100vw;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 3vw;
+    }
+
+    .service-text1 h3,
+    .service-text2 h3,
+    .service-text3 h3 {
+        width: 100%;
+        height: auto;
+        font-size: 1.5rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        letter-spacing: -0.3px;
+        color: #15152b;
+        display: block;
+        margin: 5vw 0vw 0vw 8vw;
+        text-align: center;
+    }
+
+    .service-text1 p,
+    .service-text2 p,
+    .service-text3 p {
+        width: 100%;
+        height: auto;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.65;
+        letter-spacing: 0;
+        color: #555b66;
+        display: block;
+        margin: 0vw 0vw 0vw 8vw;
+    }
+
+
+    /* ===================== Section 4 ========================= */
+
+    .destinations {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        padding-top: 12px;
+        overflow: hidden;
+        align-items: center;
+    }
+
+    .destinations__title {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #2b2b2b;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .destinations__bg {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: -70vw;
+        align-items: center;
+        background: linear-gradient(180deg,
+                #89A7B2 0%,
+                #028B95 100%);
+    }
+
+    .slider img {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        z-index: 1;
+        margin: -16vw 0vw 0vw -4vw;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .controls {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+        gap: 7vw;
+        align-items: center;
+    }
+
+    .controls button {
+        width: 8.508vw;
+        height: 8.508vw;
+        border-radius: 50%;
+        border: none;
+        background: #FFFFFF;
+        color: #F5F5F5;
+        box-shadow: 0 0 0 8px #F5F5F5;
+        cursor: pointer;
+    }
+
+    .controls button img {
+        width: 8vw;
+        height: 8vw;
+        align-items: center;
+        margin: 0vw;
+    }
+
+    .controls .btn-next {
+        background: #14384a;
+        color: #fff;
+        box-shadow: 0 0 0 8px #fff;
+    }
+
+    /* ==================== section 5 ====================== */
+
+    .process {
+        width: 100vw;
+        /* padding: 4.167vw 1.042vw; */
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin: 0vw;
+    }
+
+    .process-title {
+        width: 100%;
+        height: 100%;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #222;
+        font-family: 'Ubuntu', sans-serif;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin: 6vw 0vw 5vw 0vw;
+    }
+
+    .process-subtitle {
+        width: 100%;
+        height: 100%;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        color: #666;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin: 0vw 0vw 0vw 0vw;
+    }
+
+    .steps {
+        width: 90%;
+        height: 100%;
+        display: flex;
+        /* grid-template-columns: repeat(3, 1fr); */
+        flex-direction: column;
+    }
+
+    .step {
+        width: 90%;
+        height: 100%;
+        position: relative;
+    }
+
+    .step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 6vw;
+        left: 50%;
+        width: 220%;
+        border-top: 6px dashed #dcdce2;
+        display: none;
+    }
+
+    .step-number {
+        width: 15vw;
+        height: 15vw;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        font-family: 'Gilroy', sans-serif;
+        color: white;
+        position: relative;
+        z-index: 1;
+        margin-top: 4vw;
+        margin: 4vw 0vw 0vw 43vw;
+    }
+
+    .step:nth-child(1) .step-number {
+        background-color: #2eb0df;
+    }
+
+    .step:nth-child(2) .step-number {
+        background-color: #ffac2f;
+    }
+
+    .step:nth-child(3) .step-number {
+        background-color: #17445c;
+    }
+
+    .step h3 {
+        width: 100%;
+        height: 100%;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        color: #111827;
+        text-align: center;
+        align-items: center;
+        margin: 3vw 0vw 0vw 10vw;
+    }
+
+    .step p {
+        width: 100%;
+        height: 100%;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.65;
+        letter-spacing: -0.2px;
+        color: #666;
+        text-align: center;
+        align-items: center;
+        margin: 0vw 0vw 0vw 10vw;
+    }
+
+    /* =================== Section 6 ==================== */
+
+    .packages {
+        width: 100%;
+        height: 100%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .packages h2 {
+        width: 100%;
+        height: 100%;
+        font-size: 2rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        text-align: center;
+        align-items: center;
+        margin: 10vw 0vw 0vw 0vw;
+    }
+
+    .subtitle {
+        width: 90vw;
+        height: 100%;
+        color: #696969;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+    }
+
+    .filters {
+        display: flex;
+        justify-content: center;
+        gap: 4.688vw;
+        margin-bottom: 1.875vw;
+        margin: 10vw 0vw 0vw 0vw;
+    }
+
+    .filters button {
+        width: 27vw;
+        height: 6.188vh;
+        padding: 0.521vw 1.823vw;
+        border: none;
+        border-radius: 6px;
+        background: #F5F5F5;
+        color: #777;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        cursor: pointer;
+        margin-top: 2.604vw;
+    }
+
+    .filters button:hover,
+    .filters .active {
+        background: #123b50;
+        color: white;
+    }
+
+    .package-grid {
+        width: 90vw;
+        height: 100%;
+        display: flow;
+        flex-direction: column;
+        gap: 10vw;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin: 0vw 0vw 0vw 0vw;
+    }
+
+    .cardss {
+        width: 100%;
+        height: 100vw;
+        gap: 10vw;
+        border-radius: 8px;
+        position: relative;
+        overflow: hidden;
+        text-align: center;
+        align-items: center;
+        margin: 4vw;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .card-header h3 {
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        margin: 2vw 0vw 0vw 5vw;
+    }
+
+    .card-header span {
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        margin: 2vw 5vw 0vw 0vw;
+    }
+
+    .card-header span b {
+        color: #FFAC33;
+    }
+
+    .text-card {
+        width: 100%;
+        height: 100%;
+        background: #f1f1f1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text-card p {
+        margin-top: 0.938vw;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .card-footer {
+        margin-top: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .price small {
+        width: 65vw;
+        height: 100%;
+        display: block;
+        color: #777;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 2.26vw;
+        text-align: center;
+    }
+
+    .price strong {
+        font-size: 1rem;
+        font-weight: bold;
+        text-align: left;
+        font-family: 'Ubuntu', sans-serif;
+        margin: 0vw 40vw 0vw 0vw;
+    }
+
+    .book-btn {
+        width: 20vw;
+        height: 7vw;
+        background: #123b50;
+        color: white;
+        border: none;
+        padding: 0vw 0vw;
+        border-radius: 1.563vw;
+        cursor: pointer;
+        font-size: 0.7rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .book-btn:hover {
+        background: #0a2e43;
+        transform: translateY(-3px);
+    }
+
+    .img-card img {
+        width: 100%;
+        height: 110%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+    }
+
+    .img-card::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0.4),
+                transparent 40%);
+        pointer-events: none;
+    }
+
+    .img-card .card-header {
+        position: absolute;
+        top: 0.833vw;
+        left: 0.729vw;
+        right: 0.729vw;
+        color: white;
+        z-index: 2;
+    }
+
+
+    .featured {
+        width: 25vw;
+        height: 8vw;
+        position: absolute;
+        top: 15vw;
+        left: 2vw;
+        background-color: #f39c12;
+        color: #2C2727;
+        font-size: 1rem;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 6px;
+        z-index: 2;
+        text-align: center;
+        align-items: center;
+    }
+
+    .add-btn {
+        width: 10vw;
+        height: 10vw;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        background: white;
+        color: #123b50;
+        border: none;
+        font-size: 2rem;
+        cursor: pointer;
+        z-index: 2;
+    }
+
+    .add-btn img {
+        width: 5vw;
+        height: 5vw;
+        align-items: center;
+        justify-content: center;
+        margin: 2vw 0vw 0vw 3vw;
+    }
+
+    .heart-btn {
+        width: 5vw;
+        height: 5vw;
+        position: absolute;
+        bottom: 1.521vw;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 2.5rem;
+        cursor: pointer;
+        z-index: 2;
+        align-items: center;
+        justify-content: center;
+        margin: 0vw 5vw 6vw 0vw;
+    }
+
+    /* ================= Footer ================ */
+
+    .contact-bar {
+        background-color: #EFEFFF;
+        /* padding: 1.042vw; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4.167vw;
+        /* margin-top: 37.5vw; */
+        width: 100%;
+        height: 100%;
+    }
+
+    .number {
+        display: flex;
+        align-items: center;
+        gap: 1.563vw;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .email {
+        display: flex;
+        align-items: center;
+        gap: 1.563vw;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .phone img {
+        width: 4vw;
+        height: 4vw;
+        color: #0D3E55;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .mail img {
+        width: 4vw;
+        height: 4vw;
+        color: #0D3E55;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .contact-bar a {
+        color: #696969;
+        text-decoration: none;
+        font-size: 0.7rem;
+        font-weight: 500;
+        font-family: 'Ubuntu', sans-serif;
+        align-items: center;
+        text-align: center;
+        margin: 0vw;
+        line-height: 0vw;
+    }
+
+    .contact-bar i {
+        color: #12324a;
+        font-size: 1.25rem;
+        margin-right: 1vw;
+    }
+
+    .features {
+        width: 100vw;
+        background-color: #4CAAB8;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.042vw;
+        padding-left: 5.729vw;
+        padding-right: 4.688vw;
+    }
+
+    .feature {
+        text-align: center;
+    }
+
+    .feature img {
+        width: 6vw;
+        height: 6vw;
+        color: #0D3E55;
+    }
+
+    .feature i {
+        color: #12324a;
+        font-size: 1rem;
+        margin-bottom: 0.521vw;
+    }
+
+    .feature p {
+        color: #FFFFFF;
+        font-size: 0.5rem;
+        font-weight: 500;
+        font-family: 'Ubuntu', sans-serif;
+        margin-top: 0.521vw;
+    }
+
+    .footer {
+        background: url("./images/Footerbg.png");
+        background-size: cover;
+        background-position: center;
+        padding: 2.344vw 1.563vw 0.781vw;
+        color: white;
+    }
+
+    .footer-container {
+        display: flow;
+        grid-template-columns: 1.3fr 1fr 1.1fr;
+        gap: 2.604vw;
+        margin-left: 6.771vw;
+    }
+
+    .logo {
+        position: relative;
+        display: inline-block;
+        margin-bottom: 1.302vw;
+        padding-top: 0.781vw;
+    }
+
+    .logo i {
+        position: absolute;
+        top: -0.26vw;
+        left: 1.563vw;
+        font-size: 1.146vw;
+        transform: rotate(-45deg);
+    }
+
+    .logo span {
+        font-size: 2.604vw;
+        font-weight: bold;
+    }
+
+    .logo small {
+        position: absolute;
+        bottom: 0.625vw;
+        left: 1.823vw;
+        background-color: #12324a;
+        padding: 0.156vw 0.417vw;
+        font-size: 0.469vw;
+        letter-spacing: 0.104vw;
+    }
+
+    .brand {
+        width: 30.531vw;
+        margin-left: -5.208vw;
+    }
+
+    .brand p {
+        width: 95vw;
+        height: 100%;
+        font-size: 1rem;
+        font-family: 'Ubuntu', sans-serif;
+        line-height: 1.5;
+        margin-bottom: 1.302vw;
+        margin-top: 1vw;
+        margin-right: 1.042vw;
+    }
+
+    .socials {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        gap: 3vw;
+    }
+
+    .socials a {
+        width: 10vw;
+        height: 10vw;
+        /* background-color: #12324a;
+        color: white; */
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* margin: 0vw 0vw 0vw 5vw; */
+        /* padding: 1vw; */
+    }
+
+    .socials a:hover {
+        /* background-color: #234d68; */
+        transform: translateY(-3px);
+    }
+
+    .links {
+        display: flex;
+        gap: 10vw;
+        text-align: left;
+        /* margin: 3vw 0vw 0vw 15vw; */
+        text-decoration: underline;
+        text-underline-offset: 0.5vw;
+        margin: 3vw 0vw 0vw -3vw;
+    }
+
+    .links ul {
+        list-style: none;
+    }
+
+    .links li {
+        margin-bottom: 0.781vw;
+    }
+
+    .links a {
+        color: white;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .links a:hover {
+        opacity: 0.7;
+    }
+
+    .newsletter h3 {
+        width: 70vw;
+        height: 100%;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 0.521vw;
+        margin: 2vw 0vw 0vw -4vw;
+    }
+
+    .newsletter p {
+        width: 70vw;
+        height: 100%;
+        font-size: 0.8rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+        margin-bottom: 1.563vw;
+        margin: 0vw 0vw 0vw -4vw;
+    }
+
+    .subscribe {
+        width: 90vw;
+        height: 7.917vh;
+        display: flex;
+        gap: 3vw;
+        margin-top: 3.125vw;
+        margin: 2vw 0vw 0vw -4vw;
+    }
+
+    .subscribe input {
+        width: 100vw;
+        height: 100%;
+        border: none;
+        border-radius: 5px;
+        outline: none;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .subscribe button {
+        width: 20vw;
+        height: 100%;
+        background-color: #12324a;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .subscribe button:hover {
+        background-color: #234d68;
+    }
+
+    .subscribe button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+    #message {
+        margin-bottom: 3vw;
+        font-weight: 600;
+    }
+
+    .copyright {
+        text-align: center;
+        margin-top: 2.083vw;
+        font-size: 1rem;
+        font-weight: normal;
+        font-family: 'Ubuntu', sans-serif;
+    }
+
+    .subscribe .form-msg {
+        margin-top: 8px;
+        font-size: 14px;
+        min-height: 18px;
+        display: grid;
+    }
+
+    .subscribe .form-msg.error {
+        color: #E53935;
+    }
+
+    .subscribe .form-msg.success {
+        color: #2E7D32;
+    }
+
+    .subscribe input.invalid {
+        border: 1px solid #E53935;
+    }
+
+}
