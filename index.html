@@ -19,33 +19,32 @@
 
     <section class="hero">
 
-        <header class="navbar">
+        <header class="site-header">
+    <a href="#" class="site-logo">
+        <img src="./img/logo1.png" alt="logo">
+    </a>
 
-            <a href="#" class="logo">
-                <img src="./img/logo1 .png" alt="logo">
-            </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-            <nav class="nav">
-                <ul class="nav-links">
-                    <a href="#" class="active">Home</a>
-                    <a href="#">Activities</a>
-                    <a href="#">Packages</a>
-                    <a href="#">Contact Us</a>
-                    <a href="#">About Us</a>
-                </ul>
+    <nav class="site-nav" id="siteNav">
+        <ul class="nav-menu">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Activities</a></li>
+            <li><a href="#">Packages</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">About Us</a></li>
+        </ul>
 
-                <div class="nav-icons">
-                    <img src="./img/mdi_cart-outline.svg" alt="mdi_cart-outline">
-                    <img src="./img/accoun.svg" alt="account">
-                </div>
-
-            </nav>
-
-
-
-        </header>
-
-        <div class="hero-content">
+        <div class="nav-actions">
+            <img src="./img/mdi_cart-outline.svg" alt="cart">
+            <img src="./img/accoun.svg" alt="account">
+        </div>
+    </nav>
+</header>        <div class="hero-content">
             <h1>Dream | Explore<br>| Discover</h1>
 
             <p>
@@ -627,6 +626,35 @@
         document.getElementById("copyright-year").textContent =
             new Date().getFullYear();
     </script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.getElementById('menuToggle');
+        const nav = document.getElementById('siteNav');
+
+        function closeMenu() {
+            nav.classList.remove('is-open');
+            toggle.classList.remove('is-active');
+            toggle.setAttribute('aria-expanded', 'false');
+        }
+
+        toggle.addEventListener('click', function () {
+            const open = nav.classList.toggle('is-open');
+            toggle.classList.toggle('is-active', open);
+            toggle.setAttribute('aria-expanded', open);
+        });
+
+        // close menu when a link is clicked
+        nav.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // reset when resizing back to desktop
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 767) closeMenu();
+        });
+    });
+</script>
 </body>
 
 </html>
